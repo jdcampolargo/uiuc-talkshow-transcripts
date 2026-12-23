@@ -2,12 +2,12 @@
 const get = s => document.querySelector(s);
 const input = get('input');
 const params = new URLSearchParams(location.search);
-input.value = params.get('q') || '';
+if(input) input.value = params.get('q') || '';
 function later(fn) {
   let timer;
   return () => { clearTimeout(timer); timer = setTimeout(fn, 180); };
 }
-if (get('.grid')) {
+if (get('.filters')) {
   const grid = get('.grid'), cards = Array.from(grid.children);
   const [topic,sort] = document.querySelectorAll('select');
   topic.value = params.get('topic') || '';
@@ -48,7 +48,7 @@ if (get('.grid')) {
   topic.onchange=sort.onchange=filter;
   get('.result button').onclick=()=>{input.value='';topic.selectedIndex=sort.selectedIndex=0;filter();input.focus();};
   if(params.size)filter();
-} else {
+} else if (get('.player')) {
   const player=get('.player'), audio=get('audio'), id=player.dataset.id;
   const chapters=get('.chapters');
   if(matchMedia('(max-width:740px)').matches)chapters.open=false;
@@ -91,10 +91,13 @@ if (get('.grid')) {
     article.innerHTML=initial;
     hits=[];current=0;
     if(q){
+      // Copy the passage URL without a search term that could scroll to a different match.
+      for(const a of article.querySelectorAll('.permalink'))a.href=location.pathname+a.hash;
       for(const el of article.children){
         const text=el.textContent,low=text.toLowerCase();
         let i=low.indexOf(q),start=0;
         if(i<0)continue;
+        const link=el.querySelector(".permalink");
         el.replaceChildren();
         while(i>=0){
           const mark=document.createElement('mark');
@@ -103,6 +106,7 @@ if (get('.grid')) {
           start=i+q.length;i=low.indexOf(q,start);
         }
         el.append(text.slice(start));
+        if(link)el.append(link);
       }
     }
     prev.hidden=next.hidden=!hits.length;

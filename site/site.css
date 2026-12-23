@@ -91,3 +91,25 @@ footer{gap:13px;font-size:14px}footer a:last-child{margin:0}
 .credits{font-size:13px}
 .platforms{column-gap:12px}
 }
+.directory,.topics h2{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.directory{margin:23px 0 14px}.directory h1{font-size:clamp(23px,2.3vw,31px)}
+.directory a,.related,.transcript-label,.feature a,.topics small{font:15px/1.6 "Helvetica Neue",Arial,sans-serif;letter-spacing:normal}
+.directory a,.related a,.feature a,.about a,.transcript-label a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.related{padding:10px 0 13px;border-top:1px solid #333;color:var(--dim)}
+.filters{margin-top:0}.date time{font:inherit;color:inherit;text-decoration:none}
+.transcript-label{color:var(--dim);margin:0 0 13px}.transcript-label a{text-decoration:none}
+article>*{scroll-margin-top:100px;position:relative}
+article>:target{background:#fff8a812;box-shadow:-4px 0 var(--gold);padding-left:10px}
+.permalink{display:inline-block;color:var(--gold);font:16px sans-serif;padding:0 7px;opacity:.48}
+.permalink:after{content:'#'}
+.permalink:focus-visible,article p:hover .permalink{opacity:1}
+.topic{margin:30px 0 22px}.topic .back{justify-content:flex-start}.topic .back a{margin:0}
+.feature,.about{max-width:780px;margin:32px 0 40px;line-height:1.6}
+.feature p,.about p{margin:12px 0;color:#e2e0d9}
+.about{border-top:1px solid var(--rule);padding-top:25px;margin-top:50px}
+.about h2{margin-top:24px}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.topics a{padding:23px 0;border-top:1px solid var(--rule)}
+.topics p{margin-top:10px;color:var(--dim)}.topics small{color:var(--gold);font-size:14px}
+@media(max-width:800px){.topics{grid-template-columns:1fr}.directory{margin-top:20px;gap:4px}.directory a{font-size:14px}}
+article p[data-speaker]:target::before{content:attr(data-speaker);display:block;color:var(--gold);font:600 14px/1.4 "Helvetica Neue",Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}

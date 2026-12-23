@@ -20,3 +20,11 @@ The builder reads the Markdown transcripts from `episodes/` and metadata from `e
 ## Publication
 
 GitHub Pages serves the root of the `gh-pages` branch. Maintainers can check out that branch as a separate worktree and build into it. Review the generated changes and remove any obsolete files before committing the published pages. Updating Markdown on `main` alone does not refresh the live site.
+
+## Checking search and citation links
+
+Run `python3 site/check.py ../talkshow-preview` after building. The check compares the sitemap, canonical URLs, titles, descriptions, structured data and passage links with the generated pages.
+
+Each entry in `guides.py` uses a phrase that occurs once in the source interview. If a correction changes that phrase, select a new one and verify the answer against the recording. Keep paragraph breaks stable when possible because links use line numbers within the transcript body.
+
+`videos.json` records the publication date and duration from each YouTube video. The podcast feed supplies the separate audio dates and durations. The builder also writes a plain-text [archive guide](https://jdcampolargo.github.io/uiuc-talkshow-transcripts/guide.txt) and a public [IndexNow verification file](https://www.indexnow.org/documentation) for this archive. The build runs offline and makes no submissions.
