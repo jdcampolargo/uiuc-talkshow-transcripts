@@ -1,4 +1,4 @@
-![The UIUC Talkshow transcript archive. Each bar shows the duration of one episode from 2022 to 2026.](assets/durations.svg)
+![The UIUC Talkshow transcript archive. Each bar shows the duration of one episode from 2022 to 2026.](assets/archive.png)
 
 **[Read all 78 episodes](episodes/README.md)**  ·  **[Browse 11 topics](index/topics.md)**  ·  **[Overrated or Underrated?](index/overrated.md)**  ·  **[Download the ZIP](https://github.com/jdcampolargo/uiuc-talkshow-transcripts/archive/refs/heads/main.zip)**
 
@@ -20,6 +20,7 @@ Question | Conversation | Watch
 :--|:--|:--
 What does a black hole sound like? | [Carla Scaletti & Kurt Hebel](episodes/045.md) | [22:07](https://www.youtube.com/watch?v=vYH903J0dbI&t=1327s)
 How do you photograph one? | [Charles Gammie](episodes/042.md) | [1:28:35](https://www.youtube.com/watch?v=Roy_vx2J0hA&t=5315s)
+How do you find a hard problem worth working on? | [Jont Allen](episodes/003.md) | [00:16](https://www.youtube.com/watch?v=7u7vIZMoXXo&t=16s)
 Can you see a single photon? | [Paul Kwiat](episodes/020.md) | [37:26](https://www.youtube.com/watch?v=vJboh3aUhzc&t=2246s)
 How would you know if you were the one who was wrong? | [Daniel Simons](episodes/066.md) | [25:34](https://www.youtube.com/watch?v=-3OD-jGz444&t=1534s)
 What happens if you knock on a professor's door? | [Stephen Wolfram](episodes/029.md) | [24:15](https://www.youtube.com/watch?v=cShewypo7PY&t=1455s)
