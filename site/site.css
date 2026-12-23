@@ -77,3 +77,17 @@ footer{gap:13px;font-size:14px}footer a:last-child{margin:0}
 @media(max-width:530px){.grid{grid-template-columns:1fr}.episode h2{font-size:28px}.episode p{font-size:17px}}
 
 @media(max-width:440px){h1{font-size:clamp(28px,8.2vw,36px)}}
+
+.credits,.platforms{display:flex;align-items:baseline;gap:12px 21px;flex-wrap:wrap}
+.credits{justify-content:space-between;margin:17px 0 0;font:15px/1.5 "Helvetica Neue",Arial,sans-serif;color:var(--dim)}
+.credits a{color:#faf8f3;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#777469}
+.platforms a{color:var(--gold)}
+.credits a:hover,.credits a:focus-visible{text-decoration-color:currentColor}
+@media(max-width:840px){
+.credits{font-size:14px;justify-content:center;text-align:center}
+.platforms{justify-content:center;column-gap:16px}
+}
+@media(max-width:400px){
+.credits{font-size:13px}
+.platforms{column-gap:12px}
+}

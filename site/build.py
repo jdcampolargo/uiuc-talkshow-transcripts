@@ -19,6 +19,9 @@ shutil.copyfile(root/'assets/jont-allen.png',out/'photos/jont-allen.png')
 (out/'.nojekyll').touch()
 
 def save(path, title, description, markup, image='mast.png'):
+    hosts = '<div class="credits"><div>A show by <a href="https://www.juandavidcampolargo.com/" target="_blank" rel="noopener noreferrer">Juan David Campolargo</a> &amp; <a href="https://www.aaryamanpatel.com/" target="_blank" rel="noopener noreferrer">Aaryaman Patel</a></div>'
+    platforms = '<div class="platforms"><a href="https://podcasts.apple.com/us/podcast/the-uiuc-talkshow/id1611427075" target="_blank" rel="noopener noreferrer">Apple Podcasts</a><a href="https://open.spotify.com/show/3ezoc4xJa4DrGq7N4lhqQn" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://music.amazon.com/podcasts/73f6ff5a-9bde-423e-974f-76a000535158/the-uiuc-talkshow" target="_blank" rel="noopener noreferrer">Amazon Music</a><a href="https://anchor.fm/s/844a5e3c/podcast/rss" target="_blank" rel="noopener noreferrer">RSS</a></div>'
+    credits = hosts + (platforms if path == 'index.html' else '') + '</div>'
     (out/path).write_text(f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{h(title)} · The UIUC Talkshow</title>
@@ -29,7 +32,8 @@ def save(path, title, description, markup, image='mast.png'):
 <link rel="canonical" href="{base}{'' if path=='index.html' else path}">
 <link rel="stylesheet" href="site.css"><script defer src="site.js"></script></head>
 <body><header><a href="./" aria-label="The UIUC Talkshow · All transcripts"><img width="1400" height="283" src="mast.png" alt="The UIUC Talkshow transcripts · 78 episodes · 2022–2026"></a>
-<nav><a href="https://uiuctalkshow.substack.com/">Substack</a><a href="https://www.youtube.com/@uiuctalkshow">YouTube</a></nav></header>
+<nav aria-label="The UIUC Talkshow"><a href="https://uiuctalkshow.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a><a href="https://www.youtube.com/@uiuctalkshow" target="_blank" rel="noopener noreferrer">YouTube</a></nav></header>
+{credits}
 <main>{markup}</main>
 <footer><a href="./">All interviews</a><a href="{repo}">GitHub</a><a href="{repo}/issues/new?template=correction.md">Suggest a correction</a><a href="#top">Back to top ↑</a></footer></body></html>''')
 
@@ -86,7 +90,7 @@ for j,e in enumerate(episodes):
     player=f'''<div class="player" data-id="{yt.split('=')[-1] if yt else ''}"><div class="photo">{'<img src="photos/jont-allen.png" alt="">' if n=='3' else photo(m,False)}</div>
 <button aria-label="Play episode {n}"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3L21 12 6 21Z"/></svg></button></div>'''
     audio=f'<audio controls preload="none" src="{h(m["audio"])}"></audio>'
-    links=[('YouTube',yt),('Spotify',e['spotify']),('Apple Podcasts',m['apple']),('Substack essay',m['substack'])]
+    links=[('YouTube',yt),('Spotify',e['spotify']),('Apple Podcasts',e['apple_podcasts']),('Substack essay',m['substack'])]
     external=''.join(f'<a href="{h(u)}" target="_blank" rel="noopener">{text} ↗</a>' for text,u in links if u)
     chapters=''.join(f'''<a href="{h(c['url'])}" data-time="{c['seconds']}"><time>{c['start'].removeprefix('0:')}</time><span>{h(c['title'])}</span></a>''' for c in e['chapters'])
     neighbors=''.join(f'<a href="{url(episodes[k])}">{arrow} #{episodes[k]["number"]}</a>' for k,arrow in [(j-1,'←'),(j+1,'→')] if 0<=k<len(episodes))

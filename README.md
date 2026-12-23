@@ -2,6 +2,8 @@
 
 **[Search, watch & read](https://jdcampolargo.github.io/uiuc-talkshow-transcripts/)**  ·  **[Episode list](episodes/README.md)**  ·  **[Browse 11 topics](index/topics.md)**  ·  **[Overrated or Underrated?](index/overrated.md)**  ·  **[Download the ZIP](https://github.com/jdcampolargo/uiuc-talkshow-transcripts/archive/refs/heads/main.zip)**
 
+[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-uiuc-talkshow/id1611427075) · [Spotify](https://open.spotify.com/show/3ezoc4xJa4DrGq7N4lhqQn) · [Amazon Music](https://music.amazon.com/podcasts/73f6ff5a-9bde-423e-974f-76a000535158/the-uiuc-talkshow) · [YouTube](https://www.youtube.com/playlist?list=PL1H9UJqXvJXr3qlx9c89Rv76c6IpnwGeC) · [Substack](https://uiuctalkshow.substack.com/) · [RSS](https://anchor.fm/s/844a5e3c/podcast/rss)
+
 We met in a residence hall at the University of Illinois Urbana-Champaign. We went to dinner and spent two or three hours talking about life, physics, and what we wanted to do. We figured there had to be other people on campus we'd love talking to for that long.
 
 One of them [drove the late-night Silver bus](episodes/008.md). Another [won the Nobel Prize in Physics](episodes/033.md).
@@ -10,7 +12,7 @@ In [episode zero](episodes/000.md), we said we were optimizing for “interestin
 
 Here are all 126 hours and 33 minutes of The UIUC Talkshow in text. Each bar above is one episode. **Find something interesting and do something with it.** We'd love to [see what you make](https://github.com/jdcampolargo/uiuc-talkshow-transcripts/issues/new?template=project.md).
 
-— [Juan David Campolargo](https://github.com/jdcampolargo) & [Aaryaman Patel](https://github.com/aaryamanpatel)
+— <a href="https://www.juandavidcampolargo.com/" target="_blank" rel="noopener noreferrer">Juan David Campolargo</a> &amp; <a href="https://www.aaryamanpatel.com/" target="_blank" rel="noopener noreferrer">Aaryaman Patel</a>
 
 ## Start with a question
 
@@ -44,7 +46,7 @@ What would we tell a freshman now? | [Biren Patel interviews us](episodes/076.md
 ```sh
 git clone https://github.com/jdcampolargo/uiuc-talkshow-transcripts.git
 cd uiuc-talkshow-transcripts
-python3 search.py "free food"
+python3 search.py "curiosity"
 python3 search.py "Ramanujan" --list
 python3 search.py "black hole" --chapters
 python3 search.py --random
@@ -55,7 +57,7 @@ Phrase searches show a snippet and a link to the matching line. Use `--chapters`
 ## Inside the archive
 
 - [`episodes/`](episodes/README.md) has one Markdown file per episode, from #0 through #76, including [#43.5, After Hours with Jolim Chiu](episodes/043.5.md). Each starts with a summary, links, and chapters. The conversation follows the first horizontal rule.
-- [`episodes.json`](episodes.json) is a list of 78 records in episode order. Each has a string `number`, `title`, featured `participants`, `published` date, `duration_seconds`, `topics`, `transcript` path, source and streaming links, and `chapters`. Each chapter has a title, start time, seconds, and URL. The audio-only episode has a null `youtube` value and its chapter URLs open the episode.
+- [`episodes.json`](episodes.json) is a list of 78 records in episode order. Each has a string `number`, `title`, featured `participants`, `published` date, `duration_seconds`, `topics`, `transcript` path, transcription source, YouTube, Spotify and Apple Podcasts links, and `chapters`. Each chapter has a title, start time, seconds, and URL. The audio-only episode has a null `youtube` value and its chapter URLs open the episode.
 - [`index/`](index/topics.md) includes the topic guide, [75 chapters of Overrated or Underrated](index/overrated.md), and [passages you can help us transcribe](index/unclear.md).
 
 For example, here's how to find chapters about honeybees in the catalog.
@@ -72,7 +74,3 @@ for episode in episodes:
 ```
 
 These transcripts were edited for readability. The two hosts generally share the label **THE UIUC TALKSHOW**. Please check the recording before quoting someone, credit the guest and the show, and link to the original episode. [How we made the transcripts and how to correct them](CONTRIBUTING.md).
-
-[Watch on YouTube](https://www.youtube.com/@uiuctalkshow) · [Listen on Spotify](https://podcasters.spotify.com/pod/show/uiuctalkshow) · [Podcast feed](https://anchor.fm/s/844a5e3c/podcast/rss)
-
-Thanks to [ChatPRD's archive of Lenny's Podcast](https://github.com/ChatPRD/lennys-podcast-transcripts) for the inspiration.
