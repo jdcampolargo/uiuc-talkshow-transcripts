@@ -1,6 +1,6 @@
 ![The UIUC Talkshow transcript archive. Each bar shows the duration of one episode from 2022 to 2026.](assets/archive.png)
 
-**[Read all 78 episodes](episodes/README.md)**  ·  **[Browse 11 topics](index/topics.md)**  ·  **[Overrated or Underrated?](index/overrated.md)**  ·  **[Download the ZIP](https://github.com/jdcampolargo/uiuc-talkshow-transcripts/archive/refs/heads/main.zip)**
+**[Search, watch & read](https://jdcampolargo.github.io/uiuc-talkshow-transcripts/)**  ·  **[Episode list](episodes/README.md)**  ·  **[Browse 11 topics](index/topics.md)**  ·  **[Overrated or Underrated?](index/overrated.md)**  ·  **[Download the ZIP](https://github.com/jdcampolargo/uiuc-talkshow-transcripts/archive/refs/heads/main.zip)**
 
 We met in a residence hall at the University of Illinois Urbana-Champaign. We went to dinner and spent two or three hours talking about life, physics, and what we wanted to do. We figured there had to be other people on campus we'd love talking to for that long.
 

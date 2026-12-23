@@ -1,0 +1,630 @@
+{
+  "0": {
+    "images": [
+      "photos/0.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/0-welcome-to-the-uiuc-talkshow/id1611427075?i=1000552054825",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/48118372/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-1-23%2F38f8df44-98b8-5cd2-0219-42a858550b6b.mp3",
+    "substack": null
+  },
+  "1": {
+    "images": [
+      "photos/1.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/1-kareem-habayeb-misperceptions-as-an-engineer-and/id1611427075?i=1000552054695",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/48119328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-1-23%2F61ca5ac4-0f70-0c0b-dba3-c4fea768b359.mp3",
+    "substack": null
+  },
+  "2": {
+    "images": [
+      "photos/2.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/2-jaden-thompson-growing-up-in-indonesia-engineering/id1611427075?i=1000553108925",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/48648502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-7%2F252204858-44100-2-8364883399563.m4a",
+    "substack": null
+  },
+  "3": {
+    "images": [
+      "photos/3.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/3-jont-allen-reductionism-machine-learning-science/id1611427075?i=1000553109461",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/48648943/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-7%2F7692eeb3-cea0-cfe3-b135-1891c4197e8c.mp3",
+    "substack": null
+  },
+  "4": {
+    "images": [
+      "photos/4.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/4-nora-swinford-video-game-music-secret-admission-to/id1611427075?i=1000553775132",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/48931506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-12%2F253295495-44100-2-73539ac04e9f9.m4a",
+    "substack": null
+  },
+  "5": {
+    "images": [
+      "photos/5.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/5-lelys-bravo-statistics-climate-change-and-venezuela/id1611427075?i=1000555892784",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/49932225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-1%2F257204283-44100-2-767fe5c947f36.m4a",
+    "substack": null
+  },
+  "6": {
+    "images": [
+      "photos/6.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/6-evan-struck-speed-painting/id1611427075?i=1000557530704",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/50552248/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-13%2F5d86c051-74ca-152c-b9f0-9ee825148e10.mp3",
+    "substack": null
+  },
+  "7": {
+    "images": [
+      "photos/7.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/7-carlos-torelli-the-collective-genius-engineers/id1611427075?i=1000558440206",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/50974344/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-23%2F261240038-44100-2-89b6d85526541.m4a",
+    "substack": null
+  },
+  "8": {
+    "images": [
+      "photos/8.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/8-charles-ndungu-life-in-kenya-kindness-and-a-path/id1611427075?i=1000559546273",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/51491928/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-4%2Fa41c9a15-cac3-a8db-b29c-fc3a098378d0.mp3",
+    "substack": null
+  },
+  "9": {
+    "images": [
+      "photos/9.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/9-reuben-a-buford-may-rapping-on-the-quad/id1611427075?i=1000561932740",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/52132202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-17%2F266138970-44100-2-b9d054d18f199.m4a",
+    "substack": null
+  },
+  "10": {
+    "images": [
+      "photos/10.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/10-jason-chambers-history-of-advertising-true-fans/id1611427075?i=1000564448962",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/52742655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-4-29%2F268641659-44100-2-8be2f7955c73f.mp3",
+    "substack": null
+  },
+  "11": {
+    "images": [
+      "photos/11.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/11-husna-hussaini-languages-future-goals-and-the/id1611427075?i=1000565277768",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/53042936/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-5-5%2F269871028-44100-2-46a69091b8105.m4a",
+    "substack": null
+  },
+  "12": {
+    "images": [
+      "photos/12.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/12-juan-david-and-aaryaman-mid-season-update/id1611427075?i=1000567918994",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/54090890/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-5-27%2F273911001-44100-2-22a3ba590b4dd.mp3",
+    "substack": null
+  },
+  "13": {
+    "images": [
+      "photos/13.jpg",
+      "photos/13b.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/13-cesar-monsalud-and-aidan-finn-uiuc-reddit-daily/id1611427075?i=1000569311857",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/54580590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-6-8%2F275604846-44100-2-2ea4b3b65e35b.m4a",
+    "substack": null
+  },
+  "14": {
+    "images": [
+      "photos/14.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/14-kiruba-haran-building-an-electric-aircraft-and/id1611427075?i=1000569436807",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/54636252/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-6-10%2F275787187-44100-2-87571821fa916.m4a",
+    "substack": null
+  },
+  "15": {
+    "images": [
+      "photos/15.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/15-lt-col-joseph-timberlake-the-us-space-force/id1611427075?i=1000571601018",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/55491283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-6-29%2F278623506-44100-2-6e5b973d50c1f.m4a",
+    "substack": null
+  },
+  "16": {
+    "images": [
+      "photos/16.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/16-arya-desai-astrophysics-crying-and-neil-degrasse-tyson/id1611427075?i=1000574747151",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/55493357/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-6-29%2F278631575-44100-2-0dc336ba5fc0c.m4a",
+    "substack": null
+  },
+  "17": {
+    "images": [
+      "photos/17.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/17-jesse-ekanya-being-a-nonchalant-uganda-and/id1611427075?i=1000577235489",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/56597923/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-7-24%2F282323533-44100-2-fbb10d291fe04.m4a",
+    "substack": null
+  },
+  "18": {
+    "images": [
+      "photos/18.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/18-savannah-pagan-multipotentialist-the-tyranny/id1611427075?i=1000578353418",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/57091912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-4%2F284047165-44100-2-10c505cce6407.m4a",
+    "substack": null
+  },
+  "19": {
+    "images": [
+      "photos/19.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/19-samuel-steiner-the-most-venezuelan-guy-at-uiuc/id1611427075?i=1000579400577",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/57534623/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-14%2F285581791-44100-2-6160509d79442.m4a",
+    "substack": null
+  },
+  "20": {
+    "images": [
+      "photos/20.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/20-paul-kwiat-quantum-information-photons-and-swing/id1611427075?i=1000580001816",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/57809783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-19%2F286556622-44100-2-18518b149ed6a.mp3",
+    "substack": null
+  },
+  "21": {
+    "images": [
+      "photos/21.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/21-neal-davis-urbit-sentience-and-daos/id1611427075?i=1000581210306",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/58331873/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-8-29%2F288401733-44100-2-f889e2e328a93.mp3",
+    "substack": null
+  },
+  "22": {
+    "images": [
+      "photos/22.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/22-yash-rathod-dropping-out-startups-and-religion/id1611427075?i=1000583185969",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/59165247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-17%2F291512867-44100-2-ec99224fc1e21.mp3",
+    "substack": null
+  },
+  "23": {
+    "images": [
+      "photos/23.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/23-gary-swenson-nasa-von-braun-and-remote-sensing/id1611427075?i=1000584149874",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/59617739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-26%2F293262607-44100-2-a2322fadc37b.mp3",
+    "substack": null
+  },
+  "24": {
+    "images": [
+      "photos/24.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/24-bruce-berndt-srinivasa-ramanujan/id1611427075?i=1000584571688",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/59873424/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-9-31%2F294234755-44100-2-534e00af89ca1.mp3",
+    "substack": null
+  },
+  "25": {
+    "images": [
+      "photos/25.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/25-arend-van-der-zande-nanotechnology-everything-is/id1611427075?i=1000588577839",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/60863227/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-10-18%2F297894294-44100-2-70a62bd47dc98.mp3",
+    "substack": null
+  },
+  "26": {
+    "images": [
+      "photos/26.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/26-botond-bognar-japanese-architecture-meaning-behind/id1611427075?i=1000589665415",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/61628537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-4%2F300909447-44100-2-331f3d43b75bc.mp3",
+    "substack": null
+  },
+  "27": {
+    "images": [
+      "photos/27.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/27-stephen-boppart-future-of-medicine-surviving/id1611427075?i=1000590144178",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/61926222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-9%2F302040007-44100-2-621fd802d590d.mp3",
+    "substack": null
+  },
+  "28": {
+    "images": [
+      "photos/28.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/28-adrienne-antonson-a-journey-through-science-art/id1611427075?i=1000591423296",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/62494234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-21%2F304187501-44100-2-18b1b940a609d.mp3",
+    "substack": null
+  },
+  "29": {
+    "images": [
+      "photos/29.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/29-stephen-wolfram-college-avoiding-cs-and-building/id1611427075?i=1000596363410",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/63259991/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-0-9%2F306697568-44100-2-72669b128a8b7.mp3",
+    "substack": null
+  },
+  "30": {
+    "images": [
+      "photos/30.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/30-indranil-gupta-immigrant-computer-scientists-music/id1611427075?i=1000600819984",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/61926183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-9%2F302039776-44100-2-4c467ecd02a32.mp3",
+    "substack": null
+  },
+  "31": {
+    "images": [
+      "photos/31.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/31-gene-robinson-sequencing-genomes-bees-and-evolution/id1611427075?i=1000602845301",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/61926262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-9%2F302039710-44100-2-d29f031e629bc.mp3",
+    "substack": null
+  },
+  "32": {
+    "images": [
+      "photos/32.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/32-martin-gruebele-childlike-curiosity-ultraracing/id1611427075?i=1000605747006",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/61711415/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-5%2F301250454-44100-2-cd4d540b8993d.mp3",
+    "substack": null
+  },
+  "33": {
+    "images": [
+      "photos/33.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/33-tony-leggett-nobel-prize-dont-study-quantum-mechanics/id1611427075?i=1000608112070",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/68300451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-9%2F323053078-44100-2-50b5c33e9f00d.mp3",
+    "substack": null
+  },
+  "34": {
+    "images": [
+      "photos/34.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/34-axel-hoffmann-magnetism-flying-and-neuromorphic/id1611427075?i=1000613597666",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/61710318/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-5%2F301246104-44100-2-55b9f3c2c09f7.mp3",
+    "substack": null
+  },
+  "35": {
+    "images": [
+      "photos/35.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/35-jenny-johnson-mapping-fate-cartographic-passions/id1611427075?i=1000621164968",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/73190086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-6-9%2F338627839-44100-2-701cc5e85a13f.mp3",
+    "substack": null
+  },
+  "36": {
+    "images": [
+      "photos/36.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/36-mark-wolters-how-not-to-travel-uno-cards-and/id1611427075?i=1000623982834",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/74245493/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-7-4%2F341907916-44100-2-7293f6e404397.mp3",
+    "substack": null
+  },
+  "37": {
+    "images": [
+      "photos/37.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/37-tim-killeen-u-of-i-president-salary-educations/id1611427075?i=1000627136065",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/75567151/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-8-6%2F346002816-44100-2-e0205c125c8b5.mp3",
+    "substack": null
+  },
+  "38": {
+    "images": [
+      "photos/38.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/38-karrie-karahalios-social-media-mit-algorithmic-control/id1611427075?i=1000631480309",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/77176577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-13%2F351014074-44100-2-a235793c285ef.mp3",
+    "substack": null
+  },
+  "39": {
+    "images": [
+      "photos/39.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/39-chancellor-robert-jones-%242-7-billion-education-and/id1611427075?i=1000634983274",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/78489250/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-11%2F355109321-44100-2-f135fa1aa2a9c.mp3",
+    "substack": null
+  },
+  "40": {
+    "images": [
+      "photos/40.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/40-firdos-cambatta-entrepreneurship-investments-and/id1611427075?i=1000640006074",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/80094633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-27%2F361330156-44100-2-84798311f5b39.mp3",
+    "substack": null
+  },
+  "41": {
+    "images": [
+      "photos/41.jpg",
+      "photos/41b.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/41-inside-buckminster-fullers-geodesic-dome/id1611427075?i=1000648839822",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/83890062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-2-11%2F370556371-44100-2-9ef771bf9ab54.mp3",
+    "substack": null
+  },
+  "42": {
+    "images": [
+      "photos/42.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/42-charles-gammie-capturing-black-hole-image-astrophysics/id1611427075?i=1000654111212",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/86147538/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-3-30%2F376137172-44100-2-8de0cd51e6c4d.mp3",
+    "substack": null
+  },
+  "43": {
+    "images": [
+      "photos/43.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/43-jolim-chiu-christianity-after-life-and-video-games/id1611427075?i=1000662791541",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/89244262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-6-15%2F383219561-44100-2-392fa16e44e8f.mp3",
+    "substack": null
+  },
+  "43.5": {
+    "images": [
+      "photos/43.5.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/43-5-after-hours-w-jolim-chiu/id1611427075?i=1000662791481",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/89250998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-6-15%2F383229640-44100-2-266609cc823a3.mp3",
+    "substack": null
+  },
+  "44": {
+    "images": [
+      "photos/44.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/44-pulitzer-prize-fighting-discrimination-washington/id1611427075?i=1000666701989",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/90911017/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-26%2F385359870-44100-2-b558c4f6a2785.mp3",
+    "substack": null
+  },
+  "45": {
+    "images": [
+      "photos/45.jpg",
+      "photos/45b.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/45-carla-scaletti-kurt-hegel-sonifying-the-human/id1611427075?i=1000670478534",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/91970238/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-20%2F386708868-44100-2-f66af0a7a7216.mp3",
+    "substack": null
+  },
+  "46": {
+    "images": [
+      "photos/46.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/46-this-professor-made-nuclear-physics-viral-on-youtube/id1611427075?i=1000672180363",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/76020924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-8-17%2F347414220-44100-2-687a85ea45489.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/this-professor-made-nuclear-physics"
+  },
+  "47": {
+    "images": [
+      "photos/47.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/47-inside-the-mind-of-illinois-coach-bret-bielema/id1611427075?i=1000673034162",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/92233843/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-26%2F387099981-44100-2-53eb071f3e2ad.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/inside-the-mind-of-illinois-coach"
+  },
+  "48": {
+    "images": [
+      "photos/48.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/48-the-untold-story-of-the-mind-behind-kams-hubbard/id1611427075?i=1000674351382",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/92676804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387654931-44100-2-bbc23bdfee4c1.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/the-untold-story-of-one-of-chicagos"
+  },
+  "49": {
+    "images": [
+      "photos/49.jpg",
+      "photos/49b.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/49-why-college-wont-change-your-life-only-you-can-margaret/id1611427075?i=1000677025423",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/94330876/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-12%2F389704480-44100-2-98b42327bf455.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/why-college-wont-change-your-lifeonly"
+  },
+  "50": {
+    "images": [
+      "photos/50.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/50-the-lost-voice-of-60-million-how-marie-arana/id1611427075?i=1000690369531",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/95443125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-6%2F391077140-44100-2-6673b60d25b95.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/the-lost-voice-of-60-million-how"
+  },
+  "51": {
+    "images": [
+      "photos/51.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/51-the-real-reagan-max-boot-on-life-legend-and/id1611427075?i=1000697726514",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/98304657/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-10%2F394642078-44100-2-871335ebbaaf8.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/from-soviet-refugee-to-ronald-reagan"
+  },
+  "52": {
+    "images": [
+      "photos/52.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/52-when-empathy-becomes-a-weapon-how-a/id1611427075?i=1000700792108",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/100309344/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-24%2F397153452-44100-2-7f79c1244c83d.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/winning-with-empathy-how-one-conversation"
+  },
+  "53": {
+    "images": [
+      "photos/53.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/53-geoffrey-challen-insubordinate-by-design/id1611427075?i=1000712315096",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/103910686/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-10%2F401891979-44100-2-82051aef90ac5.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/how-a-back-row-kid-became-a-professor"
+  },
+  "54": {
+    "images": [
+      "photos/54.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/54-space-race-how-a-laser-scientist-built-a/id1611427075?i=1000721824138",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/106804629/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-13%2F405585428-44100-2-cc35e84d5f29d.mp3",
+    "substack": null
+  },
+  "55": {
+    "images": [
+      "photos/55.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/55-a-bankruptcy-expert-explains-why-millions-can/id1611427075?i=1000745976000",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/114236238/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-20%2F416447355-44100-2-728046a0ad71a.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/how-bankruptcy-can-set-you-free-robert"
+  },
+  "56": {
+    "images": [
+      "photos/56.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/56-leslie-looney-why-a-truly-advanced-civilization/id1611427075?i=1000748608277",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/115083807/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-6%2F417567340-44100-2-6ad30030a493b.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/we-are-the-universe-trying-to-understand"
+  },
+  "57": {
+    "images": [
+      "photos/57.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/57-we-have-hunter-gatherer-emotions-and-star-wars/id1611427075?i=1000750408466",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/115592777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-19%2F418383164-44100-2-41840ad54160a.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/the-archaeologist-who-studies-the"
+  },
+  "58": {
+    "images": [
+      "photos/58.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/58-yaron-brook-what-to-study-in-college-why-youll-have/id1611427075?i=1000756091175",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/117121744/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2F420327122-44100-2-4ff9149e22f96.mp3",
+    "substack": null
+  },
+  "59": {
+    "images": [
+      "photos/59.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/59-should-you-live-for-yourself-or-should-you-live/id1611427075?i=1000756091287",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/117150853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2F420329150-44100-2-3a41698461436.mp3",
+    "substack": null
+  },
+  "60": {
+    "images": [
+      "photos/60.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/60-peter-abbamonte-see-the-world-as-it-is-think-for/id1611427075?i=1000785820414",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/124725153/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-25%2F430527453-44100-2-66941ecf7433e.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/see-the-world-as-it-is"
+  },
+  "61": {
+    "images": [
+      "photos/61.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/61-she-couldnt-cross-the-berlin-wall-then-she-built/id1611427075?i=1000787207478",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/124792359/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-27%2F430683538-44100-2-ba4f28c9d4fd9.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/make-distance-disappear"
+  },
+  "62": {
+    "images": [
+      "photos/62.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/62-michael-lembeck-uaps-meeting-elon-musk-nasa-new/id1611427075?i=1000788419334",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/124792441/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-27%2F430677816-44100-2-0da6f835544de.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/he-told-elon-musk-his-mars-plan-wouldnt"
+  },
+  "63": {
+    "images": [
+      "photos/63.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/63-steven-lavalle-oculus-vr-robotics-choices-that-made/id1611427075?i=1000789764762",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/124839343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-28%2F430695940-44100-2-3b344b15d92fa.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/the-decisions-that-made-no-sense"
+  },
+  "64": {
+    "images": [
+      "photos/64.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/64-alex-epstein-climate-mastery-policy-and/id1611427075?i=1000791155498",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/90633282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-7-19%2F385014347-44100-2-43df9f5a8157a.mp3",
+    "substack": null
+  },
+  "65": {
+    "images": [
+      "photos/65.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/65-eryn-van-wijk-failure-nihilism-sean-carroll-philosophy/id1611427075?i=1000792196961",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/125182155/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-4%2F431206865-44100-2-5cccf97654abd.mp3",
+    "substack": null
+  },
+  "66": {
+    "images": [
+      "photos/66.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/66-daniel-simons-why-smart-people-get-fooled-and-how/id1611427075?i=1000793404081",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/125177998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-8%2F431413863-44100-2-ffe171e285c6f.mp3",
+    "substack": null
+  },
+  "67": {
+    "images": [
+      "photos/67.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/67-deke-weaver-the-unreliable-bestiary-treating/id1611427075?i=1000796201249",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/127051783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-7%2F433622911-44100-2-712d995d44fc6.m4a",
+    "substack": "https://uiuctalkshow.substack.com/p/make-a-life-not-a-career"
+  },
+  "68": {
+    "images": [
+      "photos/68.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/68-bruce-reznick-richard-feynman-caltech-at-16-and/id1611427075?i=1000797241463",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/126439229/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F432877005-44100-2-94aa164ed6424.mp3",
+    "substack": null
+  },
+  "69": {
+    "images": [
+      "photos/69.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/69-nicolas-yunes-what-comes-after-einstein-gravity/id1611427075?i=1000798328254",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/126571057/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F14eae9b0-8dfd-1cc1-2e30-62e16a853479.mp3",
+    "substack": null
+  },
+  "70": {
+    "images": [
+      "photos/70.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/70-mike-ross-music-saved-my-life-living-like-a/id1611427075?i=1000799601702",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/126571009/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F433045159-44100-2-db3db83bd1b25.mp3",
+    "substack": null
+  },
+  "71": {
+    "images": [
+      "photos/71.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/71-steven-sarowitz-why-young-people-have-everything/id1611427075?i=1000800977692",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/96113584/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-21%2F391912683-44100-2-6cd19a7d22324.mp3",
+    "substack": null
+  },
+  "72": {
+    "images": [
+      "photos/72.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/72-charles-chip-mcneill-the-music-chooses-you-what-it/id1611427075?i=1000802424753",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/126570972/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F433047628-44100-2-bae76bc600709.mp3",
+    "substack": null
+  },
+  "73": {
+    "images": [
+      "photos/73.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/73-woodrow-wilson-love-letters-world-war-i-the-league/id1611427075?i=1000803764091",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/128468386/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F435486727-44100-2-d72087bb649c6.mp3",
+    "substack": null
+  },
+  "74": {
+    "images": [
+      "photos/74.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/74-ian-brown-the-rocket-philosopher-liquid-rockets/id1611427075?i=1000805043031",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/126835755/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2F433359352-44100-2-69e6126d7b794.mp3",
+    "substack": null
+  },
+  "75": {
+    "images": [
+      "photos/75.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/75-bruce-fouke-living-without-a-plan-wonder/id1611427075?i=1000806376033",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/127475550/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-16%2F434289363-44100-2-81e499566ab91.mp3",
+    "substack": null
+  },
+  "76": {
+    "images": [
+      "photos/76.jpg"
+    ],
+    "apple": "https://podcasts.apple.com/us/podcast/76-the-final-episode-of-the-uiuc-talkshow/id1611427075?i=1000807635406",
+    "audio": "https://anchor.fm/s/844a5e3c/podcast/play/87827525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-5-10%2F380221831-44100-2-d0f7bd5012247.mp3",
+    "substack": "https://uiuctalkshow.substack.com/p/the-unintended-consequences-of-the-d08"
+  }
+}
