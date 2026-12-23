@@ -11,7 +11,9 @@ root = Path(__file__).resolve().parent.parent
 out = Path(sys.argv[1])
 episodes = {'episode-'+e['number']+'.html': e for e in json.loads((root/'episodes.json').read_text())}
 paths = {'index.html', 'topics.html', *episodes, *map(topic_url, GUIDES)}
-assert paths == {p.name for p in out.glob('*.html')}
+verification = 'googlee8ab6c11f4dfb59c.html'
+assert (out/verification).read_text().strip() == 'google-site-verification: '+verification
+assert paths | {verification} == {p.name for p in out.glob('*.html')}
 urls = [loc.text for loc in ET.parse(out/'sitemap.xml').findall('.//{*}loc')]
 assert len(urls) == len(set(urls)) == len(paths)
 titles, descriptions = set(), set()

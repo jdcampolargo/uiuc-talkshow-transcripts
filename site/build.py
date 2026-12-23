@@ -14,7 +14,7 @@ episodes = json.loads((root/'episodes.json').read_text())
 media = json.loads((site/'media.json').read_text())
 base = BASE
 repo = 'https://github.com/jdcampolargo/uiuc-talkshow-transcripts'
-for asset in ['site.css','site.js','mast.png']:
+for asset in ['site.css','site.js','mast.png','googlee8ab6c11f4dfb59c.html']:
     shutil.copyfile(site/asset,out/asset)
 shutil.copytree(site/'photos',out/'photos',dirs_exist_ok=True)
 shutil.copyfile(root/'assets/jont-allen.png',out/'photos/jont-allen.png')
